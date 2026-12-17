@@ -1,0 +1,100 @@
+{
+  "cases": [
+    {
+      "call": "extract_tacit_patterns",
+      "args": [
+        "linguistic_corpus_01 ancestral oral tradition rhythm"
+      ],
+      "setup": [],
+      "expect": {
+        "type": "contains",
+        "value": "status"
+      }
+    },
+    {
+      "call": "extract_tacit_patterns",
+      "args": [
+        ""
+      ],
+      "setup": [],
+      "expect": {
+        "type": "contains",
+        "value": "status"
+      }
+    },
+    {
+      "call": "simulate_native_interaction",
+      "args": [
+        "dialect_a",
+        5
+      ],
+      "setup": [],
+      "expect": {
+        "type": "in_range",
+        "min": 1,
+        "max": 5
+      }
+    },
+    {
+      "call": "simulate_native_interaction",
+      "args": [
+        "trinidad_creole",
+        0
+      ],
+      "setup": [],
+      "expect": {
+        "type": "contains",
+        "value": "status"
+      }
+    },
+    {
+      "call": "map_semantic_drift",
+      "args": [
+        "term_x",
+        1950,
+        2024
+      ],
+      "setup": [],
+      "expect": {
+        "type": "type",
+        "value": "dict"
+      }
+    },
+    {
+      "call": "map_semantic_drift",
+      "args": [
+        "term_x",
+        2024,
+        1950
+      ],
+      "setup": [],
+      "expect": {
+        "type": "contains",
+        "value": "status"
+      }
+    },
+    {
+      "call": "synthesize_cultural_context",
+      "args": [
+        "ritual_description ceremonial drum harvest",
+        0.8
+      ],
+      "setup": [],
+      "expect": {
+        "type": "truthy"
+      }
+    },
+    {
+      "call": "synthesize_cultural_context",
+      "args": [
+        "ritual_description",
+        1.5
+      ],
+      "setup": [],
+      "expect": {
+        "type": "contains",
+        "value": "status"
+      }
+    }
+  ]
+}
